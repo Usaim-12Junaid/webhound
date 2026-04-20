@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "tool": "WebHound Scanner v1.0",
+    "target": "http://192.168.56.101/mutillidae",
+    "started_at": "2026-04-20T20:53:16.425386Z",
+    "finished_at": "2026-04-20T20:54:58.965424Z",
+    "disclaimer": "For authorised security testing only. Unauthorised use is illegal and unethical."
+  },
+  "summary": {
+    "total_findings": 0,
+    "risk_score": 0,
+    "severity_counts": {},
+    "type_counts": {}
+  },
+  "findings": [],
+  "remediation": {}
+}

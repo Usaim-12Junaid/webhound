@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "tool": "WebHound Scanner v1.0",
+    "target": "http://192.168.56.101/bWAPP",
+    "started_at": "2026-04-20T21:27:40.935023Z",
+    "finished_at": "2026-04-20T21:28:24.350329Z",
+    "disclaimer": "For authorised security testing only. Unauthorised use is illegal and unethical."
+  },
+  "summary": {
+    "total_findings": 0,
+    "risk_score": 0,
+    "severity_counts": {},
+    "type_counts": {}
+  },
+  "findings": [],
+  "remediation": {}
+}
